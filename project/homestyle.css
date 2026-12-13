@@ -264,6 +264,16 @@ nav a.current:visited {
   margin-top: 10px;
 }
 
+.cards-stack .card {
+  flex-basis: 100%;
+}
+
+.card-text iframe {
+  display: block;
+  width: 100%;
+  border: 4px solid #2b1b3d;
+  margin-top: 15px;
+}
 
 /* ---------- Album and artist reviews page ---------- */
 
