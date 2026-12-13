@@ -6,6 +6,10 @@
 /* ---------- Page basics ---------- */
 
 body {
+  background-color: lime;
+}
+
+body {
   background-color: #fff1d6;
   color: #2b1b3d;
   font-family: "Courier New", Courier, monospace;
