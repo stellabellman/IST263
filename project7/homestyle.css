@@ -503,14 +503,28 @@ nav a,
 .skip,
 .button,
 .card .button,
-.field-submit input {
-  transition: background-color 0.3s ease, color 0.3s ease, transform 0.2s ease;
+.field-submit input,
+.card,
+.card-image img {
+  transition: background-color 0.3s ease, color 0.3s ease, transform 0.3s ease;
+}
+
+nav a:hover {
+  transform: scale(1.15);
 }
 
 .button:hover,
 .card .button:hover,
 .field-submit input:hover {
-  transform: translateY(-3px);
+  transform: translateY(-8px) scale(1.08) rotate(-3deg);
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+.card-image img:hover {
+  transform: rotate(3deg) scale(1.05);
 }
 
 
