@@ -113,6 +113,24 @@ nav a.current:visited {
   color: #2b1b3d;
 }
 
+.skip,
+.skip:visited {
+  display: block;
+  background-color: #2b1b3d;
+  color: #ffc531;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  text-align: center;
+  text-decoration: none;
+  padding: 10px 5%;
+}
+
+.skip:hover {
+  background-color: #ff7eb6;
+  color: #2b1b3d;
+}
+
 
 /* ---------- Hero ---------- */
 
