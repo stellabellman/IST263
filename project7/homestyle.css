@@ -64,6 +64,27 @@ h2 {
 }
 
 
+/* ---------- Skip to content link ---------- */
+
+.skip,
+.skip:visited {
+  display: block;
+  background-color: #2b1b3d;
+  color: #ffc531;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  text-align: center;
+  text-decoration: none;
+  padding: 10px 5%;
+}
+
+.skip:hover {
+  background-color: #ff7eb6;
+  color: #2b1b3d;
+}
+
+
 /* ---------- Header and navigation ---------- */
 
 .site-header {
@@ -110,24 +131,6 @@ nav a:hover {
 nav a.current,
 nav a.current:visited {
   background-color: #ffc531;
-  color: #2b1b3d;
-}
-
-.skip,
-.skip:visited {
-  display: block;
-  background-color: #2b1b3d;
-  color: #ffc531;
-  font-weight: bold;
-  text-transform: uppercase;
-  letter-spacing: 1px;
-  text-align: center;
-  text-decoration: none;
-  padding: 10px 5%;
-}
-
-.skip:hover {
-  background-color: #ff7eb6;
   color: #2b1b3d;
 }
 
@@ -250,6 +253,13 @@ nav a.current:visited {
   padding-left: 20px;
 }
 
+.card-text iframe {
+  display: block;
+  width: 100%;
+  border: 4px solid #2b1b3d;
+  margin-top: 15px;
+}
+
 .card .button,
 .card .button:visited {
   background-color: #2b1b3d;
@@ -262,12 +272,12 @@ nav a.current:visited {
   color: #2b1b3d;
 }
 
-/* Two cards per row - playlists page */
+/* Two cards per row */
 .cards-two .card {
   flex-basis: 45%;
 }
 
-/* Stacked cards - about page */
+/* Stacked image above text - about page */
 .cards-three .card-image,
 .cards-three .card-text {
   flex-basis: 100%;
@@ -278,16 +288,11 @@ nav a.current:visited {
   margin-top: 10px;
 }
 
+/* Full-width cards - playlists page */
 .cards-stack .card {
   flex-basis: 100%;
 }
 
-.card-text iframe {
-  display: block;
-  width: 100%;
-  border: 4px solid #2b1b3d;
-  margin-top: 15px;
-}
 
 /* ---------- Album and artist reviews page ---------- */
 
@@ -489,6 +494,23 @@ footer p {
 
 footer .logo {
   text-shadow: 2px 2px 0 #fff1d6;
+}
+
+
+/* ---------- Transitions and transforms (chapter 18) ---------- */
+
+nav a,
+.skip,
+.button,
+.card .button,
+.field-submit input {
+  transition: background-color 0.3s ease, color 0.3s ease, transform 0.2s ease;
+}
+
+.button:hover,
+.card .button:hover,
+.field-submit input:hover {
+  transform: translateY(-3px);
 }
 
 
