@@ -4,17 +4,18 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Tune | Moods &amp; Activities Playlists</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-  <header>
-    <p>Tune</p>
+  <header class="site-header">
+    <p class="logo">Tune</p>
     <nav>
       <ul>
         <li><a href="index.html">Home</a></li>
         <li><a href="about.html">About</a></li>
         <li><a href="albums.html">Album &amp; Artist Reviews</a></li>
-        <li><a href="playlists.html">Moods &amp; Activities Playlists</a></li>
+        <li><a class="current" href="playlists.html">Moods &amp; Activities Playlists</a></li>
       </ul>
     </nav>
   </header>
@@ -22,62 +23,82 @@
   <main>
     <h1>Moods &amp; Activities Playlists</h1>
 
-    <article>
-      <img src="../images/hiking.png" alt="Stream flowing through a wooded gorge" width="300" height="300">
-      <h2>Hiking</h2>
-      <p>Woodsy folk and campfire-ready songs for the trail. These tracks have room to breathe, with plenty of acoustic guitar and big, open choruses to keep your steps in rhythm.</p>
-      <p><strong>Highlights</strong></p>
-      <ul>
-        <li>Meet Me in the Woods - Lord Huron</li>
-        <li>Northern Attitude - Noah Kahan</li>
-        <li>Fire Fly - Childish Gambino</li>
-      </ul>
-      <p><a href="https://open.spotify.com/">See the playlist</a></p>
-    </article>
+    <div class="cards cards-two">
 
-    <article>
-      <img src="../images/reading.png" alt="Stack of open books" width="300" height="300">
-      <h2>Reading</h2>
-      <p>Quiet, gentle songs that stay in the background. Mostly soft acoustic indie folk with unhurried tempos, so the music sets the mood without pulling your attention off the page.</p>
-      <p><strong>Highlights</strong></p>
-      <ul>
-        <li>february - Hazlett</li>
-        <li>blue jean - Hazlett</li>
-        <li>doing my best - Hazlett</li>
-      </ul>
-      <p><a href="https://open.spotify.com/">See the playlist</a></p>
-    </article>
+      <article class="card">
+        <div class="card-image">
+          <img src="../images/hiking.png" alt="Stream flowing through a wooded gorge">
+        </div>
+        <div class="card-text">
+          <h2>Hiking</h2>
+          <p>Woodsy folk and campfire-ready songs for the trail. These tracks have room to breathe, with plenty of acoustic guitar and big, open choruses to keep your steps in rhythm.</p>
+          <p><strong>Highlights</strong></p>
+          <ul>
+            <li>Meet Me in the Woods - Lord Huron</li>
+            <li>Northern Attitude - Noah Kahan</li>
+            <li>Fire Fly - Childish Gambino</li>
+          </ul>
+          <a class="button" href="https://open.spotify.com/">See the playlist</a>
+        </div>
+      </article>
 
-    <article>
-      <img src="../images/homework.png" alt="Desk with a candle, mug and pencils" width="300" height="300">
-      <h2>Homework</h2>
-      <p>Mellow, steady songs for long study sessions. Nothing too jarring or high-energy, just smooth grooves that keep you focused and make a late night at the desk feel a little cozier.</p>
-      <p><strong>Highlights</strong></p>
-      <ul>
-        <li>Pillow - Malcolm Todd</li>
-        <li>Everywhere, Everything - Noah Kahan</li>
-        <li>Colors - Goldford</li>
-      </ul>
-      <p><a href="https://open.spotify.com/">See the playlist</a></p>
-    </article>
+      <article class="card">
+        <div class="card-image">
+          <img src="../images/reading.png" alt="Stack of open books">
+        </div>
+        <div class="card-text">
+          <h2>Reading</h2>
+          <p>Quiet, gentle songs that stay in the background. Mostly soft acoustic indie folk with unhurried tempos, so the music sets the mood without pulling your attention off the page.</p>
+          <p><strong>Highlights</strong></p>
+          <ul>
+            <li>february - Hazlett</li>
+            <li>blue jean - Hazlett</li>
+            <li>doing my best - Hazlett</li>
+          </ul>
+          <a class="button" href="https://open.spotify.com/">See the playlist</a>
+        </div>
+      </article>
 
-    <article>
-      <img src="../images/roadtrip.png" alt="Winding road through red rock canyons" width="300" height="300">
-      <h2>Road Trips</h2>
-      <p>Windows-down, sing-along songs for the long drive. A mix of catchy indie pop, big-hearted folk, and hip-hop that keeps the energy up from the first mile to the last.</p>
-      <p><strong>Highlights</strong></p>
-      <ul>
-        <li>Art House - Malcolm Todd</li>
-        <li>Stick Season - Noah Kahan</li>
-        <li>Bonfire - Childish Gambino</li>
-      </ul>
-      <p><a href="https://open.spotify.com/">See the playlist</a></p>
-    </article>
+      <article class="card">
+        <div class="card-image">
+          <img src="../images/homework.png" alt="Desk with a candle, mug and pencils">
+        </div>
+        <div class="card-text">
+          <h2>Homework</h2>
+          <p>Mellow, steady songs for long study sessions. Nothing too jarring or high-energy, just smooth grooves that keep you focused and make a late night at the desk feel a little cozier.</p>
+          <p><strong>Highlights</strong></p>
+          <ul>
+            <li>Pillow - Malcolm Todd</li>
+            <li>Everywhere, Everything - Noah Kahan</li>
+            <li>Colors - Goldford</li>
+          </ul>
+          <a class="button" href="https://open.spotify.com/">See the playlist</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-image">
+          <img src="../images/roadtrip.png" alt="Winding road through red rock canyons">
+        </div>
+        <div class="card-text">
+          <h2>Road Trips</h2>
+          <p>Windows-down, sing-along songs for the long drive. A mix of catchy indie pop, big-hearted folk, and hip-hop that keeps the energy up from the first mile to the last.</p>
+          <p><strong>Highlights</strong></p>
+          <ul>
+            <li>Art House - Malcolm Todd</li>
+            <li>Stick Season - Noah Kahan</li>
+            <li>Bonfire - Childish Gambino</li>
+          </ul>
+          <a class="button" href="https://open.spotify.com/">See the playlist</a>
+        </div>
+      </article>
+
+    </div>
 
   </main>
 
   <footer>
-    <p>Tune</p>
+    <p class="logo">Tune</p>
     <p>&copy; 2026 Stella Bellman</p>
   </footer>
 
